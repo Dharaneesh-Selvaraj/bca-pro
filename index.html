@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        #wel{
+            color: rgb(192, 192, 218);
+            font-style: italic;
+            text-align: center;
+            border: 2px solid black;
+            padding: 10px;
+            background-color: black;
+        }
+
+        #navbar{
+            background-color: aquamarine;
+            display: flex;
+            justify-content:space-around;
+        }
+
+    .card{
+       
+        border: 2px solid black;
+        height: 300px;
+        width: 200px;
+        border-radius: 10px;
+    }
+    .card img{
+        height: 60%;
+        width: 100%;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+    }
+
+    .cards{
+        background-color: aqua;
+        margin-top: 10px;
+         gap: 10px;
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        height: 500px;
+    }
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <h1 id="wel">Welcome to My Store</h1>
+    <nav id="navbar">
+        <p>Store</p>
+        <p>Mac</p>
+        <p>iPad</p>
+        <p>iPhone</p>
+    </nav>
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://imgv3.fotor.com/images/gallery/cartoon-character-generated-by-Fotor-ai-art-creator.jpg" alt="">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum, aspernatur.</p>
+        </div>
+        <div class="card">
+            <img src="https://imgv3.fotor.com/images/gallery/cartoon-character-generated-by-Fotor-ai-art-creator.jpg" alt="">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum, aspernatur.</p>
+        </div>
+        <div class="card">
+            <img src="https://imgv3.fotor.com/images/gallery/cartoon-character-generated-by-Fotor-ai-art-creator.jpg" alt="">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum, aspernatur.</p>
+        </div>
+        <div class="card">
+            <img src="https://imgv3.fotor.com/images/gallery/cartoon-character-generated-by-Fotor-ai-art-creator.jpg" alt="">
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum, aspernatur.</p>
+        </div>
+        
+        
+    </div>
+    <h1 class="text-green-300">TAILWIND</h1>
+</body>
+</html>
